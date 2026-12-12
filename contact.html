@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Ganesh Basel</title>
+  <meta name="description" content="Ganesh Basel (Rishi): content creator from Nepal. Reels, photography and travel videos.">
+  <link rel="icon" href="assets/images/profile/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Get in <span>Touch</span></h1>
+        <p>Have a project, collab or question? Send a message below and it comes straight to my WhatsApp.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2 style="font-size:2rem">Let's <span class="red">talk</span></h2>
+          <ul class="info-list" id="contact-info"></ul>
+          <h3 style="margin-bottom:14px">Follow <span class="red">me</span></h3>
+          <div class="socials" data-socials></div>
+        </div>
+        <form id="contact-form" class="contact-card" novalidate>
+          <div class="form-title"><span class="wa-icon"></span><div><b>Send a direct message</b><small>Opens WhatsApp with your message ready to send</small></div></div>
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Your phone or email (optional)<input name="reply" autocomplete="email"></label>
+          <label>What do you need?
+            <select name="subject">
+              <option>Collab</option>
+              <option>Brand promotion</option>
+              <option>Reels / Shorts</option>
+              <option>Photography</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" required></textarea></label>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <div><button class="btn btn-primary" type="submit">Send on WhatsApp</button></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <!-- Content files (edit these, not the page) -->
+  <script src="data/site.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

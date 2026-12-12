@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Ganesh Basel</title>
+  <meta name="description" content="Ganesh Basel (Rishi): content creator from Nepal. Reels, photography and travel videos.">
+  <link rel="icon" href="assets/images/profile/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="role" data-site="role"></div>
+        <h1 data-site="name"></h1>
+        <p data-site="heroText"></p>
+        <div class="btn-row">
+          <a href="portfolio.html" class="btn btn-primary">My work</a>
+          <a href="creator-side.html" class="btn btn-outline">My content</a>
+          <a href="contact.html" class="btn btn-outline">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT glimpse -->
+    <section class="section">
+      <div class="container home-about">
+        <div class="frame"><img class="about-img" alt="Portrait of Ganesh Basel"></div>
+        <div>
+          <div class="section-head" style="margin-bottom:16px">
+            <div class="kicker">About</div>
+            <h2>Hi, I'm <span class="red" data-site="name"></span></h2>
+          </div>
+          <p style="font-size:1.1rem" data-site="aboutShort"></p>
+          <div class="stats" id="stats"></div>
+          <a href="about.html" class="more">More about me →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO glimpse -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="glimpse-head">
+          <div class="section-head">
+            <div class="kicker">Portfolio</div>
+            <h2>Work <span class="red">Experience</span></h2>
+          </div>
+          <a href="portfolio.html" class="more">View portfolio →</a>
+        </div>
+        <div class="grid" id="exp-cards"></div>
+      </div>
+    </section>
+
+    <!-- BEYOND THE EDIT glimpse -->
+    <section class="section">
+      <div class="container">
+        <div class="glimpse-head">
+          <div class="section-head">
+            <div class="kicker">Creator Side</div>
+            <h2>Follow my <span class="red">Content</span></h2>
+            <p>YouTube videos, Facebook reels, Instagram stories and the things I love outside editing.</p>
+          </div>
+          <a href="creator-side.html" class="more">Explore →</a>
+        </div>
+        <div class="minis" id="home-channels"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT glimpse -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>Got a project in mind?</h2>
+        <p>Collabs, promotions, reels or a shoot. Let's talk.</p>
+        <div class="btn-row" style="justify-content:center"><a href="contact.html" class="btn btn-primary">Contact me</a></div>
+        <div class="socials" data-socials></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <!-- Content files (edit these, not the page) -->
+  <script src="data/site.js"></script>
+  <script src="data/resume.js"></script>
+  <script src="data/creator.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
